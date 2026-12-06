@@ -114,7 +114,7 @@
     "@vscode/test-electron": "^3.1.0",
     "@vscode/vsce": "^4.0.0",
     "esbuild": "^0.28.2",
-    "glob": "^14.0.3",
+    "glob": "^15.0.0",
     "mocha": "^12.0.3",
     "rolldown": "~1.2.12",
     "typescript": "~7.0.2",
