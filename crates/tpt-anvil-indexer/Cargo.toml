@@ -45,6 +45,6 @@ rusqlite = { version = "0.43", features = ["bundled"] }
 tantivy = "0.27"
 
 # File traversal
-walkdir = "2"
+walkdir = "3"
 ignore = "0.4"
 
